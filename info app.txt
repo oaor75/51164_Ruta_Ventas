@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "stitch": {
+      "serverUrl": "https://stitch.googleapis.com/mcp",
+      "headers": {
+        "X-Goog-Api-Key": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}
+{
+  "servers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${input:github_mcp_pat}"
+      }
+    }
+  },
+  
+  Haz el primer commit de este proyecto incluyendo el PRD a este git https://github.com/oaor75/51164_Ruta_Ventas.git
+  
+  
+  
+  Aquí tienes las credenciales de acceso de prueba que he sembrado automáticamente en el sistema (y que puedes auto-completar con un solo clic usando los accesos rápidos en la pantalla de Login):
+
+💼 Rol: Administrador (Carlos Ruiz)
+Usuario (Email): admin@vidanatural.es
+Contraseña: admin123
+Permisos: Acceso total a dashboard analítico, mapas, CRUD de pedidos, catálogo de productos, CRM de tiendas e itinerarios de rutas.
+🚚 Rol: Vendedor / Repartidor (Mateo Torres)
+Usuario (Email): mateo@vidanatural.es
+Contraseña: vendedor123
+Permisos: Acceso táctil optimizado para tablets, ver su ruta asignada del día (Ruzafa y El Carmen), GPS a Google Maps, marcación rápida de entregas y cargador de stock de furgoneta.
+🚚 Rol: Vendedor / Repartidor (Lucía Gómez)
+Usuario (Email): lucia@vidanatural.es
+Contraseña: vendedor123
+Permisos: Mismo perfil táctil que Mateo para su furgoneta y rutas asignadas.
