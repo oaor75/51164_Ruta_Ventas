@@ -1,15 +1,12 @@
 {
-  "mcpServers": {
+  "servers": {
     "stitch": {
-      "serverUrl": "https://stitch.googleapis.com/mcp",
+      "type": "http",
+      "url": "https://stitch.googleapis.com/mcp",
       "headers": {
         "X-Goog-Api-Key": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
       }
-    }
-  }
-}
-{
-  "servers": {
+    },
     "github": {
       "type": "http",
       "url": "https://api.githubcopilot.com/mcp/",
@@ -17,7 +14,8 @@
         "Authorization": "Bearer ${input:github_mcp_pat}"
       }
     }
-  },
+  }
+}
   
   Haz el primer commit de este proyecto incluyendo el PRD a este git https://github.com/oaor75/51164_Ruta_Ventas.git
   
