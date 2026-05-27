@@ -62,21 +62,34 @@ export default function AdminPedidosPage() {
 
   const getStatusBadge = (status: OrderStatus) => {
     const base = "text-[9px] font-bold px-2 py-0.5 rounded border uppercase inline-block";
+    let classes = "";
     switch (status) {
       case 'entregado':
-        return `${base} bg-emerald-950/60 border-emerald-500/20 text-emerald-400`;
+        classes = `${base} bg-emerald-950/60 border-emerald-500/20 text-emerald-400`;
+        break;
       case 'parcial':
-        return `${base} bg-amber-950/60 border-amber-500/20 text-amber-400`;
+        classes = `${base} bg-amber-950/60 border-amber-500/20 text-amber-400`;
+        break;
       case 'en_ruta':
-        return `${base} bg-cyan-950/60 border-cyan-500/20 text-cyan-400 animate-pulse`;
+        classes = `${base} bg-cyan-950/60 border-cyan-500/20 text-cyan-400 animate-pulse`;
+        break;
       case 'pendiente':
-        return `${base} bg-slate-900 border-slate-800 text-slate-400`;
+        classes = `${base} bg-slate-900 border-slate-800 text-slate-400`;
+        break;
       case 'cancelado':
-        return `${base} bg-red-950/60 border-red-500/20 text-red-400`;
+        classes = `${base} bg-red-950/60 border-red-500/20 text-red-400`;
+        break;
       default:
-        return `${base} bg-slate-900 border-slate-800 text-slate-400`;
+        classes = `${base} bg-slate-900 border-slate-800 text-slate-400`;
     }
+
+    return (
+      <span className={classes}>
+        {status.replace('_', ' ')}
+      </span>
+    );
   };
+
 
   const getSourceIcon = (source: string) => {
     switch (source) {
